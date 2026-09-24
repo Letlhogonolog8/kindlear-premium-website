@@ -8,10 +8,11 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Home | Kindleah InvePro">
   <meta property="og:description" content="Professional support for studies, research and business documents. Thesis, compliance, business plans — 1–7 day delivery.">
-  <meta property="og:image" content="assets/logo1.png">
+  <meta property="og:image" content="https://kindleahinvepro.co.za/assets/og-image.jpg">
   <meta property="og:url" content="https://kindleahinvepro.co.za/index.html">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -25,11 +26,11 @@
     <span>Kindleah <strong>InvePro</strong></span>
   </a>
 
-  <button class="menu-toggle" aria-label="Open navigation" onclick="document.body.classList.toggle('nav-open')">
+  <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
     <span></span><span></span><span></span>
   </button>
 
-  <nav class="nav">
+  <nav class="nav" id="site-nav" aria-label="Main">
     <a href="index.html">Home</a>
     <a href="services.html">Services</a>
     <a href="pricing.html">Pricing</a>
@@ -47,7 +48,7 @@
     <h1>Professional support for your studies, research and business documents.</h1>
     <p>Kindleah InvePro helps students, professionals and small businesses with research methodology, thesis support, business plans, compliance documents and registrations.</p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="https://wa.me/27844770485?text=Hi%20Kindleah%20InvePro%2C%20I%20would%20like%20to%20book%20a%20consultation." target="_blank">Book via WhatsApp</a>
+      <a class="btn btn-gradient" href="https://wa.me/27844770485?text=Hi%20Kindleah%20InvePro%2C%20I%20would%20like%20to%20book%20a%20consultation." target="_blank" rel="noopener">Book via WhatsApp</a>
       <a class="btn btn-secondary" href="services.html">View Services</a>
     </div>
     <div class="trust-row">
@@ -65,8 +66,11 @@
   </div>
 </section>
 
-<section class="logo-strip reveal">
-  <p>Trusted support for academic writing, technical editing and business compliance.</p>
+<section class="stats-strip reveal" aria-label="Kindleah InvePro at a glance">
+  <div><strong>Est. 2021</strong><span>Supporting clients since</span></div>
+  <div><strong>1–7 days</strong><span>Typical delivery time</span></div>
+  <div><strong>9 services</strong><span>Academic &amp; business</span></div>
+  <div><strong>Honours–PhD</strong><span>Research levels supported</span></div>
 </section>
 
 <section class="section">
@@ -77,25 +81,25 @@
   </div>
   <div class="service-grid">
     <article class="service-card reveal">
-      <span class="icon">📚</span>
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
       <h3>Thesis & Research</h3>
       <p>Proposal, literature review, methodology, data collection, analysis and full thesis support.</p>
-    </article>
+    <a class="card-link" href="thesis-research-support.html">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></article>
     <article class="service-card reveal delay-1">
-      <span class="icon">✍️</span>
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
       <h3>Editing & Proofreading</h3>
       <p>Language editing, proofreading, formatting and technical document polishing.</p>
-    </article>
+    <a class="card-link" href="thesis-research-support.html">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></article>
     <article class="service-card reveal delay-2">
-      <span class="icon">🏢</span>
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg></span>
       <h3>Business Compliance</h3>
       <p>CK, SARS, BBBEE, CSD profile, bank account guidance and compliance documentation.</p>
-    </article>
+    <a class="card-link" href="business-compliance.html">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></article>
     <article class="service-card reveal delay-3">
-      <span class="icon">📊</span>
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg></span>
       <h3>Business Plans</h3>
       <p>Professional business plans, business profiles, proposals and funding-ready documents.</p>
-    </article>
+    <a class="card-link" href="business-plans.html">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></article>
   </div>
 </section>
 
@@ -108,22 +112,22 @@
       </div>
       <div class="visual-stats">
         <div class="visual-stat">
-          <span class="stat-icon">🔬</span>
+          <span class="stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></svg></span>
           <strong>Qualitative</strong>
           <small>Interviews, thematic analysis, case studies</small>
         </div>
         <div class="visual-stat">
-          <span class="stat-icon">📊</span>
+          <span class="stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg></span>
           <strong>Quantitative</strong>
           <small>Statistical analysis, surveys, data sets</small>
         </div>
         <div class="visual-stat">
-          <span class="stat-icon">🔀</span>
+          <span class="stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>
           <strong>Mixed Methods</strong>
           <small>Combined approach for comprehensive research</small>
         </div>
         <div class="visual-stat">
-          <span class="stat-icon">⚡</span>
+          <span class="stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
           <strong>1–7 Days</strong>
           <small>Fast, professional delivery</small>
         </div>
@@ -156,12 +160,23 @@
   </div>
 </section>
 
+<section class="section">
+  <div class="callout review-invite reveal">
+    <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+    <div>
+      <h3>Worked with us? Share your experience.</h3>
+      <p>Your feedback helps other students and business owners choose with confidence. Reviews are checked before they appear on the website.</p>
+    </div>
+    <a class="btn btn-primary" href="review.html">Leave a review</a>
+  </div>
+</section>
+
 <section class="cta-band reveal">
   <div>
     <h2>Ready to get started?</h2>
     <p>Book a consultation through WhatsApp and get guidance today.</p>
   </div>
-  <a class="btn btn-light" href="https://wa.me/27844770485?text=Hi%20Kindleah%20InvePro%2C%20I%20need%20help%20with%20your%20services." target="_blank">Book on WhatsApp</a>
+  <a class="btn btn-light" href="https://wa.me/27844770485?text=Hi%20Kindleah%20InvePro%2C%20I%20need%20help%20with%20your%20services." target="_blank" rel="noopener">Book on WhatsApp</a>
 </section>
 
 </main>
@@ -174,16 +189,21 @@
     </div>
     <div>
       <h4>Services</h4>
-      <a href="services.html">Research Methodology</a>
-      <a href="services.html">Thesis Support</a>
-      <a href="services.html">Business Plans</a>
-      <a href="services.html">Company Compliance</a>
+      <a href="thesis-research-support.html">Thesis &amp; Research Support</a>
+      <a href="business-compliance.html">Business Compliance</a>
+      <a href="business-plans.html">Business Plans &amp; Profiles</a>
+      <a href="safety-file.html">Safety Files</a>
     </div>
     <div>
       <h4>Contact</h4>
-      <p>084 477 0485 / 062 519 6687</p>
-      <p>kindleahinvestment@gmail.com</p>
+      <p><a href="tel:+27844770485">084 477 0485</a> / <a href="tel:+27625196687">062 519 6687</a></p>
+      <a href="mailto:kindleahinvestment@gmail.com">kindleahinvestment@gmail.com</a>
       <p>www.kindleahinvest.wixsite.com</p>
+    </div>
+    <div>
+      <h4>Clients</h4>
+      <a href="review.html">Leave a review</a>
+      <a href="contact.html">Send a request</a>
     </div>
   </div>
   <div class="footer-bottom">
@@ -191,7 +211,7 @@
   </div>
 </footer>
 
-<a class="floating-whatsapp" href="https://wa.me/27844770485?text=Hi%20Kindleah%20InvePro%2C%20I%20would%20like%20to%20book%20a%20consultation." target="_blank" aria-label="Book via WhatsApp"><img src="assets/whatsapp-icon-png.jpg" alt="WhatsApp"></a>
+<a class="floating-whatsapp" href="https://wa.me/27844770485?text=Hi%20Kindleah%20InvePro%2C%20I%20would%20like%20to%20book%20a%20consultation." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></a>
 <script src="script.js"></script>
 
 </body>

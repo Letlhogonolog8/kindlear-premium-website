@@ -10,12 +10,13 @@ Pages included:
 - pricing.html
 - about.html
 - contact.html
+- thesis-research-support.html, business-compliance.html, business-plans.html, safety-file.html
+- review.html, review-thanks.html, thank-you.html
 
 Assets included:
+- logo1.png (site logo)
+- og-image.jpg (link preview image)
 - tutor.jpg
-- research-services.jpg
-- business-services.jpg
-- logo.png
 - favicon.png
 
 How to run:

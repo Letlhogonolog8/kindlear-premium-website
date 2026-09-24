@@ -8,14 +8,20 @@
 
 ```
 kindleah-premium-website/
-├── index.html       # Home page
-├── services.html    # Services listing
-├── pricing.html     # Pricing tiers
-├── about.html       # About page
-├── contact.html     # Contact form + details
-├── style.css        # Single shared stylesheet (577 lines)
-├── script.js        # Single shared JS file (20 lines)
-└── assets/          # Images and brand assets (logo.png, favicon.png, *.jpg)
+├── index.html                    # Home page (stats strip, review invitation)
+├── services.html                 # Services listing (cards link to detail pages)
+├── thesis-research-support.html  # Service detail pages share one layout:
+├── business-compliance.html      #   hero, what's included + price panel,
+├── business-plans.html           #   steps, FAQ, CTA. <body data-section="services.html">
+├── safety-file.html              #   keeps "Services" highlighted in the nav.
+├── pricing.html                  # Pricing tiers + FAQ
+├── about.html                    # About page + academic integrity statement
+├── contact.html                  # Contact form (Netlify Forms or WhatsApp) + details
+├── thank-you.html                # Form success page (form action)
+├── review.html / review-thanks.html  # Client review form (Netlify Forms, moderated)
+├── style.css                     # Single shared stylesheet
+├── script.js                     # Single shared JS file
+└── assets/                       # Images and brand assets (logo1.png, og-image.jpg, favicon.png, *.jpg)
 ```
 
 All pages share an identical `<header>` and `<footer>` — copy the structure from `index.html` when adding a new page.
@@ -44,7 +50,8 @@ start .\index.html
 
 **JavaScript**
 - Vanilla JS only — no libraries or frameworks
-- `script.js` handles two things: scroll-reveal animation and mobile nav close on link click
+- `script.js` handles scroll-reveal, the mobile nav, active nav link, the testimonial slider and contact form validation
+- Icons are inline SVG (Lucide style, `stroke="currentColor"`) inside `.icon` / `.stat-icon` spans — no emoji
 
 ## Scroll-Reveal Animation System
 
@@ -52,9 +59,17 @@ Add `.reveal` to any element to animate it in on scroll. Stagger siblings with `
 
 ## WhatsApp Integration
 
-All CTA buttons and the floating button use `https://wa.me/27844770485`. To change the phone number, search all files for `27844770485` and replace with the new international number (no `+` prefix).
+All CTA buttons, the floating button and the contact form's WhatsApp option use `https://wa.me/27844770485`. To change the phone number, search all files for `27844770485` and replace with the new international number (no `+` prefix).
 
 ```powershell
 # Find all occurrences
 findstr /s "27844770485" *.html
 ```
+
+## Contact Form
+
+`contact.html` posts to **Netlify Forms** (`data-netlify="true"`, honeypot `bot-field`, redirect to `thank-you.html`). It only delivers submissions when the site is hosted on Netlify; enable email notifications under Site settings → Forms. Locally the POST fails (the static server does not accept it) — this is expected. The "Send via WhatsApp instead" button works everywhere.
+
+## Client Reviews
+
+`review.html` posts to Netlify Forms (form name `review`). Reviews are **moderated**: they arrive in the Netlify dashboard (Forms → review) and are not published automatically. To publish approved reviews, add `.testimonial-card` figures inside a `.slider` / `.testimonial-track` block on `index.html` (styles and slider JS already exist; see git history for the original markup) and replace the `.review-invite` callout or place the slider above it.

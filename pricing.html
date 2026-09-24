@@ -8,10 +8,11 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Pricing | Kindleah InvePro">
   <meta property="og:description" content="Transparent pricing: CK/SARS/BBBEE/CSD from R900, Business Plan R1,500, Safety File R3,500. Contact us for a custom quote.">
-  <meta property="og:image" content="assets/logo1.png">
+  <meta property="og:image" content="https://kindleahinvepro.co.za/assets/og-image.jpg">
   <meta property="og:url" content="https://kindleahinvepro.co.za/pricing.html">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -25,11 +26,11 @@
     <span>Kindleah <strong>InvePro</strong></span>
   </a>
 
-  <button class="menu-toggle" aria-label="Open navigation" onclick="document.body.classList.toggle('nav-open')">
+  <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
     <span></span><span></span><span></span>
   </button>
 
-  <nav class="nav">
+  <nav class="nav" id="site-nav" aria-label="Main">
     <a href="index.html">Home</a>
     <a href="services.html">Services</a>
     <a href="pricing.html">Pricing</a>
@@ -54,25 +55,25 @@
   </div>
   <div class="pricing-grid">
     <div class="price-card reveal">
-      <span class="icon">✅</span>
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
       <h3>CK, SARS, BBBEE &amp; CSD</h3>
       <p class="price">R900</p>
       <p>Company registration, SARS, BBBEE and CSD profile documentation.</p>
-      <a class="btn btn-primary" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20CK%2C%20SARS%2C%20BBBEE%20and%20CSD%20support." target="_blank">Book on WhatsApp</a>
+      <a class="btn btn-primary" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20CK%2C%20SARS%2C%20BBBEE%20and%20CSD%20support." target="_blank" rel="noopener">Book on WhatsApp</a>
     </div>
     <div class="price-card featured reveal delay-1">
-      <span class="icon">⭐</span>
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
       <h3>CK, SARS, BBBEE, CSD &amp; Profile</h3>
       <p class="price">R1,600</p>
       <p>Full compliance package including a professional business profile document.</p>
-      <a class="btn btn-light" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20the%20full%20compliance%20and%20profile%20package." target="_blank">Book on WhatsApp</a>
+      <a class="btn btn-light" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20the%20full%20compliance%20and%20profile%20package." target="_blank" rel="noopener">Book on WhatsApp</a>
     </div>
     <div class="price-card reveal delay-2">
-      <span class="icon">🏢</span>
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg></span>
       <h3>Business Profile</h3>
       <p class="price">R1,200</p>
       <p>Professional company profile document for credibility and business proposals.</p>
-      <a class="btn btn-primary" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20a%20business%20profile." target="_blank">Book on WhatsApp</a>
+      <a class="btn btn-primary" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20a%20business%20profile." target="_blank" rel="noopener">Book on WhatsApp</a>
     </div>
   </div>
 </section>
@@ -85,25 +86,25 @@
   </div>
   <div class="pricing-grid">
     <div class="price-card reveal">
-      <span class="icon">📈</span>
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span>
       <h3>Business Plan</h3>
       <p class="price">R1,500</p>
       <p>Structured business plan for funding applications, operations and growth strategy.</p>
-      <a class="btn btn-primary" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20a%20business%20plan." target="_blank">Book on WhatsApp</a>
+      <a class="btn btn-primary" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20a%20business%20plan." target="_blank" rel="noopener">Book on WhatsApp</a>
     </div>
     <div class="price-card featured reveal delay-1">
-      <span class="icon">🦺</span>
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z"/><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path d="M4 15v-3a6 6 0 0 1 6-6"/><path d="M14 6a6 6 0 0 1 6 6v3"/></svg></span>
       <h3>Safety File</h3>
       <p class="price">R3,500</p>
       <p>Comprehensive safety file for occupational health and safety compliance requirements.</p>
-      <a class="btn btn-light" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20a%20safety%20file." target="_blank">Book on WhatsApp</a>
+      <a class="btn btn-light" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20a%20safety%20file." target="_blank" rel="noopener">Book on WhatsApp</a>
     </div>
     <div class="price-card reveal delay-2">
-      <span class="icon">📋</span>
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></span>
       <h3>Business Proposal</h3>
       <p class="price">Custom quote</p>
       <p>Professional proposals tailored to your specific opportunity, tender or funding application.</p>
-      <a class="btn btn-primary" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20a%20business%20proposal." target="_blank">Get a Quote</a>
+      <a class="btn btn-primary" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20a%20business%20proposal." target="_blank" rel="noopener">Get a Quote</a>
     </div>
   </div>
 </section>
@@ -116,22 +117,22 @@
   </div>
   <div class="service-grid large">
     <article class="service-card reveal">
-      <span class="icon">📚</span>
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
       <h3>Thesis &amp; Research Support</h3>
       <p>Proposal, literature review, methodology, data collection and full thesis guidance.</p>
-      <a class="btn btn-primary" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20thesis%20and%20research%20support." target="_blank">Get a Quote</a>
+      <a class="btn btn-primary" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20thesis%20and%20research%20support." target="_blank" rel="noopener">Get a Quote</a>
     </article>
     <article class="service-card reveal delay-1">
-      <span class="icon">✍️</span>
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
       <h3>Technical Editing &amp; Proofreading</h3>
       <p>Language editing, formatting, proofreading and professional document polishing.</p>
-      <a class="btn btn-primary" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20editing%20and%20proofreading." target="_blank">Get a Quote</a>
+      <a class="btn btn-primary" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20editing%20and%20proofreading." target="_blank" rel="noopener">Get a Quote</a>
     </article>
     <article class="service-card reveal delay-2">
-      <span class="icon">📒</span>
+      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg></span>
       <h3>Bookkeeping &amp; Accounting</h3>
       <p>Bookkeeping, accounting records and financial document preparation for your business.</p>
-      <a class="btn btn-primary" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20bookkeeping%20and%20accounting%20support." target="_blank">Get a Quote</a>
+      <a class="btn btn-primary" href="https://wa.me/27844770485?text=Hi%2C%20I%20need%20bookkeeping%20and%20accounting%20support." target="_blank" rel="noopener">Get a Quote</a>
     </article>
   </div>
   <p class="pricing-note reveal">All prices are subject to scope and complexity. Contact us to confirm your quote — 084 477 0485 / 062 519 6687.</p>
@@ -176,7 +177,7 @@
     <h2>Not sure which service you need?</h2>
     <p>Message us on WhatsApp and we will guide you to the right package.</p>
   </div>
-  <a class="btn btn-light" href="https://wa.me/27844770485?text=Hi%20Kindleah%20InvePro%2C%20I%20would%20like%20help%20choosing%20the%20right%20service." target="_blank">Chat on WhatsApp</a>
+  <a class="btn btn-light" href="https://wa.me/27844770485?text=Hi%20Kindleah%20InvePro%2C%20I%20would%20like%20help%20choosing%20the%20right%20service." target="_blank" rel="noopener">Chat on WhatsApp</a>
 </section>
 
 </main>
@@ -189,16 +190,21 @@
     </div>
     <div>
       <h4>Services</h4>
-      <a href="services.html">Research Methodology</a>
-      <a href="services.html">Thesis Support</a>
-      <a href="services.html">Business Plans</a>
-      <a href="services.html">Company Compliance</a>
+      <a href="thesis-research-support.html">Thesis &amp; Research Support</a>
+      <a href="business-compliance.html">Business Compliance</a>
+      <a href="business-plans.html">Business Plans &amp; Profiles</a>
+      <a href="safety-file.html">Safety Files</a>
     </div>
     <div>
       <h4>Contact</h4>
-      <p>084 477 0485 / 062 519 6687</p>
-      <p>kindleahinvestment@gmail.com</p>
+      <p><a href="tel:+27844770485">084 477 0485</a> / <a href="tel:+27625196687">062 519 6687</a></p>
+      <a href="mailto:kindleahinvestment@gmail.com">kindleahinvestment@gmail.com</a>
       <p>www.kindleahinvest.wixsite.com</p>
+    </div>
+    <div>
+      <h4>Clients</h4>
+      <a href="review.html">Leave a review</a>
+      <a href="contact.html">Send a request</a>
     </div>
   </div>
   <div class="footer-bottom">
@@ -206,7 +212,7 @@
   </div>
 </footer>
 
-<a class="floating-whatsapp" href="https://wa.me/27844770485?text=Hi%20Kindleah%20InvePro%2C%20I%20would%20like%20to%20book%20a%20consultation." target="_blank" aria-label="Book via WhatsApp"><img src="assets/whatsapp-icon-png.jpg" alt="WhatsApp"></a>
+<a class="floating-whatsapp" href="https://wa.me/27844770485?text=Hi%20Kindleah%20InvePro%2C%20I%20would%20like%20to%20book%20a%20consultation." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></a>
 <script src="script.js"></script>
 
 </body>
